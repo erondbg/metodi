@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "metodi", "metodi\metodi.csproj", "{2BB3EAE3-9723-4FFE-BC6A-ACF62915CE82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BB3EAE3-9723-4FFE-BC6A-ACF62915CE82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BB3EAE3-9723-4FFE-BC6A-ACF62915CE82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BB3EAE3-9723-4FFE-BC6A-ACF62915CE82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BB3EAE3-9723-4FFE-BC6A-ACF62915CE82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E0FC7FC6-C950-43D8-AE0B-F8E3D0AD435B}
+	EndGlobalSection
+EndGlobal
